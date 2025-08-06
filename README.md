@@ -18,11 +18,11 @@ Siga os passos abaixo para executar a aplicação no seu ambiente local:
 
 1.  **Clone o repositório:**
     ```bash
-    git clone [https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git](https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git)
+    git clone [https://github.com/FuturoDEV-Joinville-V4/m1s09-aula-1-introducao-a-hooks.git](https://github.com/FuturoDEV-Joinville-V4/m1s09-aula-1-introducao-a-hooks.git)
     ```
 2.  **Navegue até a pasta do projeto:**
     ```bash
-    cd SEU_REPOSITORIO
+    cd m1s09-aula-1-introducao-a-hooks
     ```
 3.  **Instale as dependências:**
     ```bash
